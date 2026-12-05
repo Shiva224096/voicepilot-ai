@@ -1,0 +1,41 @@
+﻿id,org_id,name,contact_person,phone,email,payment_terms_days,is_msme,quality_rejection_rate,single_source,category
+1,1,Precision Forgings,Gaurav Thakkar,+919815366377,sales@precisionforgings.example,30,True,0.8,False,Raw material
+2,1,Sai Castings,Nitin Mittal,+919853666845,sales@saicastings.example,30,False,8.7,True,Job work
+3,1,Om Sai Bright Steel,Manoj Pandya,+919899663618,sales@omsaibrightsteel.example,60,True,2.6,False,Job work
+4,1,Shakti Hydraulics Supply,Mahesh Desai,+919818209702,sales@shaktihydraulicssu.example,30,True,7.1,False,Services
+5,1,Unique Bearings Agency,Mahesh Sinha,+919805802566,sales@uniquebearingsagen.example,30,False,2.0,False,Consumables
+6,1,Mahalaxmi Fasteners,Sanjay Bansal,+919834672994,sales@mahalaxmifasteners.example,30,True,1.4,True,Bought-out
+7,1,Ganpati Packaging,Gaurav Gupta,+919869385977,sales@ganpatipackaging.example,60,False,1.4,False,Consumables
+8,1,Kaveri Lubricants Depot,Imran Goyal,+919869263296,sales@kaverilubricantsde.example,60,True,3.2,True,Raw material
+9,1,Sharda Electricals,Pooja Desai,+919848413768,sales@shardaelectricals.example,30,False,0.7,False,Job work
+10,1,Vishwakarma Machine Tools,Harish Bose,+919824380701,sales@vishwakarmamachine.example,60,True,3.9,False,Raw material
+11,1,Navkar Steel Traders,Meena Khanna,+919825777118,sales@navkarsteeltraders.example,30,False,2.2,False,Bought-out
+12,1,Jyoti Industrial Paints,Amit Agarwal,+919891241862,sales@jyotiindustrialpai.example,30,False,1.4,False,Bought-out
+13,1,Rajhans Transport Co.,Sanjay Shah,+919883708164,sales@rajhanstransportco.example,60,True,3.5,False,Bought-out
+14,1,Balaji Tooling,Imran Rao,+919831060053,sales@balajitooling.example,30,True,9.9,False,Bought-out
+15,1,Deccan Heat Treaters,Amit Shah,+919868155839,sales@deccanheattreaters.example,30,False,2.0,False,Raw material
+16,1,Shubham Powder Coating,Imran Parekh,+919820650637,sales@shubhampowdercoati.example,30,True,3.0,False,Raw material
+17,1,Arihant Metals,Sanjay Menon,+919849718924,sales@arihantmetals.example,30,False,9.3,False,Bought-out
+18,1,Global Seals & Gaskets,Farhan Kulkarni,+919857150997,sales@globalsealsgaskets.example,60,True,2.4,False,Raw material
+19,1,Sahyadri Engineering Services,Pooja Agarwal,+919891436391,sales@sahyadriengineerin.example,30,True,1.1,False,Raw material
+20,1,Tirupati Corrugators,Pooja Pandya,+919875245086,sales@tirupaticorrugator.example,45,False,3.4,False,Bought-out
+21,1,Vardhman Alloys,Ritu Patel,+919833968527,sales@vardhmanalloys.example,30,True,4.3,True,Bought-out
+22,1,Kohinoor Electro Plating,Sanjay Bansal,+919812983381,sales@kohinoorelectropla.example,60,False,3.3,False,Bought-out
+23,1,Ambica Pattern Shop,Ashok Rao,+919844973471,sales@ambicapatternshop.example,45,True,2.1,False,Consumables
+24,1,Siddhivinayak Logistics,Deepak Chauhan,+919806614982,sales@siddhivinayaklogis.example,30,True,2.2,False,Services
+25,1,Pragati Calibration Labs,Nitin Gupta,+919852732300,sales@pragaticalibration.example,45,True,10.7,False,Job work
+26,1,Laxmi Abrasives,Kavita Rathod,+919849160169,sales@laxmiabrasives.example,30,True,1.3,False,Job work
+27,1,Hindustan Gauges,Sneha Rathod,+919850663370,sales@hindustangauges.example,45,False,3.2,False,Job work
+28,1,Sterling Pneumatics,Ashok Sinha,+919824399201,sales@sterlingpneumatics.example,30,False,7.7,False,Raw material
+29,1,Matoshree Labour Services,Sneha Singh,+919862644886,sales@matoshreelabourser.example,45,False,4.2,False,Raw material
+30,1,Supreme CNC Spares,Manoj Mittal,+919824364027,sales@supremecncspares.example,30,True,2.0,False,Job work
+31,1,Swastik Wire Products,Harish Desai,+919825223728,sales@swastikwireproduct.example,30,True,1.0,True,Bought-out
+32,1,Kalpataru Chemicals,Sanjay Nair,+919867912141,sales@kalpataruchemicals.example,60,True,0.3,False,Consumables
+33,1,Nilkanth Foundry,Kiran Mehta,+919804090138,sales@nilkanthfoundry.example,30,True,4.3,False,Consumables
+34,1,Yash Bearings & Belts,Nitin Thakkar,+919896555535,sales@yashbearingsbelts.example,60,True,1.7,False,Raw material
+35,1,Mahadev Machining,Rakesh Sinha,+919862091843,sales@mahadevmachining.example,45,True,3.9,False,Bought-out
+36,1,Shiv Shakti Scrap Buyers,Rakesh Parekh,+919805057397,sales@shivshaktiscrapbuy.example,60,False,1.7,False,Consumables
+37,1,Prime Safety Equipments,Kiran Joshi,+919849328980,sales@primesafetyequipme.example,30,True,3.8,False,Consumables
+38,1,Western India Gas Agency,Amit Bose,+919817833321,sales@westernindiagasage.example,30,True,0.9,False,Consumables
+39,1,Royal Crane Services,Meena Malhotra,+919847128715,sales@royalcraneservices.example,30,False,2.8,False,Consumables
+40,1,Indus Valve Components,Kavita Bhosale,+919863341411,sales@indusvalvecomponen.example,30,True,1.0,False,Services
