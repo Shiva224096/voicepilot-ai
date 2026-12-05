@@ -1,8 +1,0 @@
-﻿id,org_id,name,email,phone,role,title,preferred_lang
-1,1,Anil Sharma,anil@shreeganesh.example,+919810433218,owner,Managing Director,en
-2,1,Priya Iyer,priya@shreeganesh.example,+919819600133,finance,Finance Manager / CFO,en
-3,1,Rohit Patil,rohit@shreeganesh.example,+919889083863,warehouse,Warehouse & Inventory Manager,hi
-4,1,Sunita Deshmukh,sunita@shreeganesh.example,+919879402654,operations,Operations Manager,hi
-5,1,Vikram Joshi,vikram@shreeganesh.example,+919823511615,procurement,Procurement Manager,en
-6,1,Neha Kapoor,neha@shreeganesh.example,+919859407816,viewer,Internal Auditor (read-only),en
-7,2,Ramesh Nair,ramesh@coastalagro.example,+919852601815,owner,Partner,en
