@@ -1,9 +1,0 @@
-**/node_modules
-**/.venv
-**/__pycache__
-**/*.db
-**/.env
-backend/reports
-frontend/dist
-dummy-data
-docs
