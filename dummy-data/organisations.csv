@@ -1,0 +1,3 @@
+﻿id,name,timezone,gst_number,industry_type,city,ca_name,ca_email,ca_phone,owner_email,sales_team_email,sales_team_phone
+1,Shree Ganesh Precision Components Pvt. Ltd.,Asia/Kolkata,27AAKCS4821M1Z6,Precision engineering – manufacturing & trading,"Bhiwandi, Maharashtra",CA Rajesh Kulkarni (Kulkarni & Associates),ca.rajesh@kulkarni-associates.example,+919800000101,anil.sharma@shreeganesh.example,sales@shreeganesh.example,+919800000102
+2,Coastal Agro Traders LLP,Asia/Kolkata,32AAQFC7781K1Z2,Agri trading,"Kochi, Kerala",CA Thomas Varghese,ca.thomas@varghese.example,+919800000201,ramesh@coastalagro.example,sales@coastalagro.example,+919800000202

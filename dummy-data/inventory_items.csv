@@ -1,0 +1,321 @@
+﻿id,org_id,sku_code,name,category,warehouse,qty,unit,unit_cost,last_movement_date,reorder_level,monthly_sales_avg,expiry_date,batch_no,is_consignment,consignment_party,flagged_for_clearance
+1,1,SKU-ELE-1001,Inductive Proximity Sensor M12 PNP NO,Electrical,WH-B Vasai,301.0,pcs,921.68,2026-09-12,60.0,56.0,,B2487-23,True,Mehta & Sons,False
+2,1,SKU-ELE-1002,Inductive Proximity Sensor M12 PNP NO,Electrical,WH-C Chakan (Pune),374.0,pcs,927.24,2026-09-08,66.0,59.0,,B2528-10,False,,False
+3,1,SKU-BEA-1003,Taper Roller Bearing 33227,Bearings,WH-C Chakan (Pune),72.0,pcs,1114.51,2026-08-28,36.0,39.0,,B2556-51,False,,False
+4,1,SKU-CHE-1004,Epoxy Primer Red Oxide 4 L,Chemicals,WH-C Chakan (Pune),24.0,tin,1346.71,2026-06-25,5.0,0.0,2027-01-23,B2555-99,False,,False
+5,1,SKU-LUB-1005,Industrial Gear Oil EP-220 (20 L),Lubricants,WH-C Chakan (Pune),52.0,can,5171.23,2026-10-09,13.0,14.0,2027-01-22,B2567-32,False,,False
+6,1,SKU-LUB-1006,Hydraulic Oil HLP-68 (20 L),Lubricants,WH-A Bhiwandi,274.0,can,3656.81,2026-09-09,55.0,38.0,2027-08-16,B2509-11,False,,False
+7,1,SKU-FAS-1007,Nyloc Nut M6 SS304,Fasteners,WH-B Vasai,370.0,pcs,3.58,2026-11-05,187.0,141.0,,B2438-17,False,,False
+8,1,SKU-LUB-1008,Industrial Gear Oil EP-140 (20 L),Lubricants,WH-C Chakan (Pune),351.0,can,4667.26,2026-10-31,58.0,41.0,2027-08-30,B2531-99,False,,False
+9,1,SKU-LUB-1009,Industrial Gear Oil EP-90 (20 L),Lubricants,WH-B Vasai,16.0,can,5606.71,2026-10-27,46.0,45.0,2027-02-27,B2600-66,False,,False
+10,1,SKU-HYD-1010,"Hydraulic Hose Fitting 1/2"" BSP Tee",Hydraulics,WH-C Chakan (Pune),38.0,pcs,1268.7,2026-10-20,14.0,14.0,,B2445-75,False,,False
+11,1,SKU-FAS-1011,Nyloc Nut M12 SS304,Fasteners,WH-A Bhiwandi,59.0,pcs,9.4,2026-11-09,105.0,87.0,,B2440-15,False,,False
+12,1,SKU-CAS-1012,CI Casting – Pump Housing PH-265,Castings,WH-C Chakan (Pune),327.0,pcs,5765.18,2026-10-28,69.0,55.0,,B2419-50,False,,False
+13,1,SKU-HYD-1013,"Hydraulic Hose Fitting 3/8"" BSP Tee",Hydraulics,WH-A Bhiwandi,132.0,pcs,735.58,2026-09-21,39.0,36.0,,B2485-52,False,,False
+14,1,SKU-CHE-1014,Anaerobic Thread Locker High Strength 50 ml,Chemicals,WH-A Bhiwandi,6.0,pcs,545.64,2026-04-14,5.0,0.0,2027-05-12,B2565-88,False,,False
+15,1,SKU-HYD-1015,"Hydraulic Hose Fitting 1/4"" BSP Tee",Hydraulics,WH-B Vasai,16.0,pcs,1518.58,2026-11-01,25.0,26.0,,B2496-75,False,,False
+16,1,SKU-ELE-1016,Power Contactor 40 A 3-pole,Electrical,WH-A Bhiwandi,56.0,pcs,2131.55,2026-11-06,29.0,34.0,,B2538-78,False,,False
+17,1,SKU-BEA-1017,Deep Groove Ball Bearing 6221-2RS,Bearings,WH-A Bhiwandi,640.0,pcs,269.4,2026-10-02,389.0,355.0,,B2590-65,False,,False
+18,1,SKU-FAS-1018,Hex Bolt M24x150 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,92.0,pcs,24.23,2026-11-04,42.0,49.0,,B2548-39,False,,False
+19,1,SKU-HYD-1019,Gear Pump GP-36 cc/rev,Hydraulics,WH-B Vasai,13.0,pcs,7866.39,2026-11-14,5.0,3.0,,B2559-18,False,,False
+20,1,SKU-BEA-1020,Taper Roller Bearing 30218,Bearings,WH-A Bhiwandi,36.0,pcs,1580.07,2026-11-05,7.0,7.0,,B2408-70,False,,False
+21,1,SKU-RAW-1021,EN8 Bright Bar Ø50 mm,Raw Material,WH-A Bhiwandi,1613.0,kg,92.72,2026-11-14,286.0,284.0,,B2604-92,False,,False
+22,1,SKU-CHE-1022,Anaerobic Thread Locker Medium Strength 50 ml,Chemicals,WH-C Chakan (Pune),34.0,pcs,274.89,2026-09-22,8.0,7.0,2026-12-29,B2592-54,False,,False
+23,1,SKU-RAW-1023,SS316 Round Bar Ø32 mm,Raw Material,WH-C Chakan (Pune),418.0,kg,227.7,2026-09-22,145.0,118.0,,B2605-82,False,,False
+24,1,SKU-BEA-1024,Taper Roller Bearing 33228,Bearings,WH-A Bhiwandi,82.0,pcs,1390.08,2026-11-24,18.0,14.0,,B2572-93,False,,False
+25,1,SKU-HYD-1025,"Hydraulic Hose Fitting 1/4"" BSP 90° Elbow",Hydraulics,WH-C Chakan (Pune),113.0,pcs,590.32,2026-11-20,31.0,30.0,,B2546-56,False,,False
+26,1,SKU-LUB-1026,Hydraulic Oil HLP-46 (20 L),Lubricants,WH-A Bhiwandi,292.0,can,4328.45,2026-11-19,62.0,47.0,2027-05-19,B2588-52,False,,False
+27,1,SKU-PAC-1027,Corrugated Box 5-ply 600x400x400,Packaging,WH-B Vasai,102.0,pcs,82.54,2026-11-17,55.0,60.0,,B2436-78,False,,False
+28,1,SKU-RAW-1028,SS316 Round Bar Ø25 mm,Raw Material,WH-C Chakan (Pune),38.0,kg,290.02,2026-08-08,5.0,0.0,,B2549-61,False,,False
+29,1,SKU-RAW-1029,SS316 Round Bar Ø16 mm,Raw Material,WH-C Chakan (Pune),644.0,kg,319.86,2026-10-29,309.0,246.0,,B2598-85,False,,False
+30,1,SKU-LUB-1030,Industrial Gear Oil EP-140 (20 L),Lubricants,WH-B Vasai,91.0,can,4511.0,2026-11-24,27.0,34.0,2027-02-08,B2436-67,False,,False
+31,1,SKU-RAW-1031,EN8 Bright Bar Ø25 mm,Raw Material,WH-C Chakan (Pune),28.0,kg,91.13,2026-07-21,5.0,0.0,,B2460-18,False,,False
+32,1,SKU-HYD-1032,Gear Pump GP-33 cc/rev,Hydraulics,WH-A Bhiwandi,301.0,pcs,8859.26,2026-11-20,55.0,52.0,,B2411-93,False,,False
+33,1,SKU-LUB-1033,Hydraulic Oil HLP-32 (20 L),Lubricants,WH-C Chakan (Pune),40.0,can,4436.72,2026-06-18,5.0,0.0,2027-05-27,B2494-85,False,,False
+34,1,SKU-FAS-1034,Hex Bolt M20x60 Gr 8.8 HDG,Fasteners,WH-B Vasai,28.0,pcs,35.5,2026-07-01,5.0,0.0,,B2555-10,False,,False
+35,1,SKU-CAS-1035,CI Casting – Pump Housing PH-325,Castings,WH-A Bhiwandi,36.0,pcs,5897.38,2026-11-10,14.0,15.0,,B2431-94,False,,False
+36,1,SKU-HYD-1036,"Hydraulic Hose Fitting 3/4"" BSP 90° Elbow",Hydraulics,WH-C Chakan (Pune),102.0,pcs,828.65,2026-11-05,18.0,15.0,,B2412-26,True,Ghosh Traders,False
+37,1,SKU-BEA-1037,Taper Roller Bearing 31202,Bearings,WH-B Vasai,7.0,pcs,4043.39,2026-04-17,5.0,0.0,,B2611-46,False,,False
+38,1,SKU-FAS-1038,Hex Bolt M10x80 Gr 8.8 HDG,Fasteners,WH-C Chakan (Pune),15.0,pcs,14.4,2026-04-26,5.0,0.0,,B2447-89,False,,False
+39,1,SKU-HYD-1039,Gear Pump GP-20 cc/rev,Hydraulics,WH-C Chakan (Pune),133.0,pcs,8105.6,2026-09-27,33.0,39.0,,B2452-76,False,,False
+40,1,SKU-FAS-1040,Nyloc Nut M8 SS304,Fasteners,WH-B Vasai,13.0,pcs,26.58,2026-08-18,5.0,0.0,,B2555-79,False,,False
+41,1,SKU-BEA-1041,Deep Groove Ball Bearing 6226-2RS,Bearings,WH-C Chakan (Pune),1322.0,pcs,122.57,2026-10-30,304.0,276.0,,B2551-99,False,,False
+42,1,SKU-HYD-1042,Gear Pump GP-40 cc/rev,Hydraulics,WH-A Bhiwandi,32.0,pcs,6114.22,2026-08-06,5.0,0.0,,B2591-10,True,Ghosh Traders,False
+43,1,SKU-FAS-1043,Nyloc Nut M16 SS304,Fasteners,WH-A Bhiwandi,308.0,pcs,21.26,2026-11-20,180.0,166.0,,B2465-43,False,,False
+44,1,SKU-ELE-1044,Inductive Proximity Sensor M30 PNP NO,Electrical,WH-B Vasai,89.0,pcs,1544.27,2026-10-05,16.0,15.0,,B2543-71,False,,False
+45,1,SKU-HYD-1045,Gear Pump GP-29 cc/rev,Hydraulics,WH-C Chakan (Pune),31.0,pcs,7458.12,2026-11-04,14.0,10.0,,B2580-30,False,,False
+46,1,SKU-FAS-1046,Nyloc Nut M8 SS304,Fasteners,WH-C Chakan (Pune),199.0,pcs,24.42,2026-11-16,411.0,319.0,,B2402-21,False,,False
+47,1,SKU-CAS-1047,CI Casting – Pump Housing PH-341,Castings,WH-C Chakan (Pune),28.0,pcs,3120.57,2026-11-24,21.0,25.0,,B2503-88,False,,False
+48,1,SKU-LUB-1048,Industrial Gear Oil EP-90 (20 L),Lubricants,WH-A Bhiwandi,344.0,can,3429.99,2026-10-12,71.0,56.0,2026-12-03,B2531-76,False,,False
+49,1,SKU-HYD-1049,"Hydraulic Hose Fitting 1"" BSP Straight",Hydraulics,WH-C Chakan (Pune),29.0,pcs,1089.43,2026-11-19,10.0,12.0,,B2502-61,False,,False
+50,1,SKU-RAW-1050,SS316 Round Bar Ø40 mm,Raw Material,WH-A Bhiwandi,1460.0,kg,311.11,2026-10-24,286.0,286.0,,B2609-45,False,,False
+51,1,SKU-HYD-1051,"Hydraulic Hose Fitting 1"" BSP Straight",Hydraulics,WH-B Vasai,38.0,pcs,126.88,2026-04-02,5.0,0.0,,B2476-53,False,,False
+52,1,SKU-FAS-1052,Nyloc Nut M16 SS304,Fasteners,WH-B Vasai,575.0,pcs,24.21,2026-08-31,171.0,133.0,,B2594-53,False,,False
+53,1,SKU-ELE-1053,Power Contactor 40 A 3-pole,Electrical,WH-C Chakan (Pune),21.0,pcs,1841.82,2026-09-11,6.0,6.0,,B2481-62,False,,False
+54,1,SKU-HYD-1054,Gear Pump GP-25 cc/rev,Hydraulics,WH-B Vasai,45.0,pcs,11560.82,2026-11-05,20.0,23.0,,B2547-44,False,,False
+55,1,SKU-RAW-1055,EN8 Bright Bar Ø63 mm,Raw Material,WH-C Chakan (Pune),21.0,kg,84.97,2026-07-10,5.0,0.0,,B2452-41,False,,False
+56,1,SKU-CHE-1056,Anaerobic Thread Locker Medium Strength 50 ml,Chemicals,WH-A Bhiwandi,57.0,pcs,700.38,2026-11-24,50.0,44.0,2027-08-20,B2524-57,False,,False
+57,1,SKU-LUB-1057,Hydraulic Oil HLP-46 (20 L),Lubricants,WH-C Chakan (Pune),223.0,can,3002.32,2026-09-11,72.0,50.0,2027-09-07,B2535-64,False,,False
+58,1,SKU-PAC-1058,Corrugated Box 5-ply 800x600x500,Packaging,WH-A Bhiwandi,239.0,pcs,124.36,2026-11-14,105.0,94.0,,B2577-11,False,,False
+59,1,SKU-BEA-1059,Deep Groove Ball Bearing 6223-2RS,Bearings,WH-B Vasai,410.0,pcs,397.79,2026-10-16,128.0,137.0,,B2557-53,False,,False
+60,1,SKU-CHE-1060,Anaerobic Thread Locker Medium Strength 50 ml,Chemicals,WH-B Vasai,131.0,pcs,719.55,2026-11-13,26.0,25.0,2027-02-16,B2548-97,False,,False
+61,1,SKU-HYD-1061,"Hydraulic Hose Fitting 1"" BSP 90° Elbow",Hydraulics,WH-B Vasai,15.0,pcs,1539.54,2026-11-01,12.0,11.0,,B2562-76,False,,False
+62,1,SKU-LUB-1062,Hydraulic Oil HLP-46 (20 L),Lubricants,WH-B Vasai,8.0,can,3849.24,2026-10-30,23.0,27.0,2027-07-17,B2425-67,False,,False
+63,1,SKU-CHE-1063,Anaerobic Thread Locker High Strength 50 ml,Chemicals,WH-B Vasai,1385.0,pcs,450.34,2026-11-23,519.0,352.0,2027-08-18,B2600-46,False,,False
+64,1,SKU-CHE-1064,Anaerobic Thread Locker High Strength 50 ml,Chemicals,WH-C Chakan (Pune),213.0,pcs,747.13,2026-11-02,50.0,58.0,2027-01-29,B2564-53,False,,False
+65,1,SKU-ELE-1065,Inductive Proximity Sensor M30 PNP NO,Electrical,WH-C Chakan (Pune),21.0,pcs,2690.91,2026-09-29,6.0,7.0,,B2582-44,False,,False
+66,1,SKU-CHE-1066,Epoxy Primer Red Oxide 4 L,Chemicals,WH-B Vasai,269.0,tin,2034.45,2026-09-15,52.0,35.0,2026-11-27,B2461-94,False,,False
+67,1,SKU-HYD-1067,Gear Pump GP-57 cc/rev,Hydraulics,WH-C Chakan (Pune),38.0,pcs,4752.85,2026-10-20,7.0,8.0,,B2502-77,True,Pillai Steel Corporation,False
+68,1,SKU-FAS-1068,Hex Bolt M8x60 Gr 8.8 HDG,Fasteners,WH-C Chakan (Pune),734.0,pcs,60.83,2026-11-06,207.0,204.0,,B2433-26,False,,False
+69,1,SKU-RAW-1069,EN8 Bright Bar Ø20 mm,Raw Material,WH-A Bhiwandi,1416.0,kg,95.8,2026-09-29,280.0,248.0,,B2435-99,False,,False
+70,1,SKU-RAW-1070,EN8 Bright Bar Ø50 mm,Raw Material,WH-C Chakan (Pune),1667.0,kg,88.53,2026-11-03,324.0,293.0,,B2489-71,False,,False
+71,1,SKU-HYD-1071,"Hydraulic Hose Fitting 1/4"" BSP 90° Elbow",Hydraulics,WH-B Vasai,57.0,pcs,350.46,2026-11-18,8.0,10.0,,B2521-78,False,,False
+72,1,SKU-BEA-1072,Deep Groove Ball Bearing 6227-2RS,Bearings,WH-B Vasai,95.0,pcs,457.33,2026-11-02,188.0,154.0,,B2544-65,False,,False
+73,1,SKU-CHE-1073,Epoxy Primer Grey 4 L,Chemicals,WH-A Bhiwandi,48.0,tin,1515.1,2026-10-06,25.0,26.0,2027-03-18,B2605-88,False,,False
+74,1,SKU-HYD-1074,Gear Pump GP-28 cc/rev,Hydraulics,WH-C Chakan (Pune),46.0,pcs,5945.22,2026-10-01,20.0,14.0,,B2517-89,False,,False
+75,1,SKU-ELE-1075,Power Contactor 32 A 3-pole,Electrical,WH-C Chakan (Pune),1.0,pcs,2618.45,2026-10-20,9.0,11.0,,B2433-66,False,,False
+76,1,SKU-BEA-1076,Deep Groove Ball Bearing 6201-2RS,Bearings,WH-A Bhiwandi,1264.0,pcs,380.75,2026-11-20,221.0,164.0,,B2603-14,False,,False
+77,1,SKU-LUB-1077,Hydraulic Oil HLP-32 (20 L),Lubricants,WH-A Bhiwandi,95.0,can,3463.33,2026-11-02,41.0,36.0,2027-03-24,B2404-25,False,,False
+78,1,SKU-HYD-1078,"Hydraulic Hose Fitting 3/4"" BSP 90° Elbow",Hydraulics,WH-A Bhiwandi,2696.0,pcs,414.79,2026-10-25,510.0,381.0,,B2500-97,False,,False
+79,1,SKU-LUB-1079,Industrial Gear Oil EP-220 (20 L),Lubricants,WH-A Bhiwandi,112.0,can,5485.23,2026-10-25,43.0,37.0,2027-04-17,B2414-95,False,,False
+80,1,SKU-RAW-1080,SS316 Round Bar Ø16 mm,Raw Material,WH-A Bhiwandi,600.0,kg,211.66,2026-10-16,177.0,146.0,,B2411-84,True,Kadam Machinery,False
+81,1,SKU-PAC-1081,Corrugated Box 5-ply 800x600x500,Packaging,WH-C Chakan (Pune),459.0,pcs,38.02,2026-11-02,98.0,85.0,,B2595-90,False,,False
+82,1,SKU-BEA-1082,Taper Roller Bearing 30212,Bearings,WH-C Chakan (Pune),89.0,pcs,921.85,2026-11-23,16.0,16.0,,B2607-66,False,,False
+83,1,SKU-CAS-1083,CI Casting – Pump Housing PH-228,Castings,WH-A Bhiwandi,99.0,pcs,5280.88,2026-11-12,46.0,36.0,,B2483-69,False,,False
+84,1,SKU-HYD-1084,Gear Pump GP-48 cc/rev,Hydraulics,WH-C Chakan (Pune),168.0,pcs,4613.8,2026-11-10,27.0,20.0,,B2564-74,True,Mehta Pumps & Valves,False
+85,1,SKU-RAW-1085,EN8 Bright Bar Ø20 mm,Raw Material,WH-C Chakan (Pune),1036.0,kg,88.13,2026-09-02,220.0,169.0,,B2597-80,False,,False
+86,1,SKU-CAS-1086,CI Casting – Pump Housing PH-413,Castings,WH-B Vasai,2.0,pcs,3550.78,2026-11-06,9.0,8.0,,B2409-35,False,,False
+87,1,SKU-FAS-1087,Nyloc Nut M6 SS304,Fasteners,WH-C Chakan (Pune),1581.0,pcs,20.42,2026-10-14,339.0,274.0,,B2556-19,False,,False
+88,1,SKU-BEA-1088,Deep Groove Ball Bearing 6207-2RS,Bearings,WH-A Bhiwandi,2245.0,pcs,137.51,2026-11-06,383.0,290.0,,B2582-17,False,,False
+89,1,SKU-HYD-1089,Gear Pump GP-43 cc/rev,Hydraulics,WH-A Bhiwandi,37.0,pcs,6355.68,2026-09-30,22.0,15.0,,B2499-34,False,,False
+90,1,SKU-RAW-1090,SS316 Round Bar Ø40 mm,Raw Material,WH-C Chakan (Pune),1273.0,kg,314.23,2026-11-06,384.0,290.0,,B2548-55,False,,False
+91,1,SKU-RAW-1091,EN8 Bright Bar Ø80 mm,Raw Material,WH-A Bhiwandi,418.0,kg,80.78,2026-11-10,100.0,85.0,,B2481-80,False,,False
+92,1,SKU-HYD-1092,"Hydraulic Hose Fitting 1"" BSP Tee",Hydraulics,WH-A Bhiwandi,78.0,pcs,1490.7,2026-11-09,19.0,18.0,,B2586-14,False,,False
+93,1,SKU-LUB-1093,Industrial Gear Oil EP-90 (20 L),Lubricants,WH-C Chakan (Pune),89.0,can,4245.16,2026-10-29,31.0,21.0,2026-11-27,B2577-45,False,,False
+94,1,SKU-CAS-1094,CI Casting – Pump Housing PH-148,Castings,WH-A Bhiwandi,103.0,pcs,2210.38,2026-11-22,36.0,25.0,,B2424-83,False,,False
+95,1,SKU-CHE-1095,Epoxy Primer Zinc Rich 4 L,Chemicals,WH-A Bhiwandi,179.0,tin,1420.8,2026-10-03,29.0,32.0,2027-01-03,B2477-14,False,,False
+96,1,SKU-ELE-1096,Inductive Proximity Sensor M12 PNP NO,Electrical,WH-A Bhiwandi,4.0,pcs,2005.18,2026-09-29,5.0,2.0,,B2539-82,False,,False
+97,1,SKU-CAS-1097,CI Casting – Pump Housing PH-267,Castings,WH-C Chakan (Pune),308.0,pcs,1568.79,2026-10-22,72.0,48.0,,B2424-38,False,,False
+98,1,SKU-ELE-1098,Inductive Proximity Sensor M18 PNP NO,Electrical,WH-B Vasai,196.0,pcs,835.73,2026-11-16,50.0,38.0,,B2529-65,False,,False
+99,1,SKU-CAS-1099,CI Casting – Pump Housing PH-169,Castings,WH-B Vasai,197.0,pcs,4085.83,2026-10-11,36.0,38.0,,B2463-19,False,,False
+100,1,SKU-HYD-1100,Gear Pump GP-59 cc/rev,Hydraulics,WH-B Vasai,67.0,pcs,9539.41,2026-10-28,11.0,9.0,,B2489-86,False,,False
+101,1,SKU-BEA-1101,Deep Groove Ball Bearing 6212-2RS,Bearings,WH-B Vasai,515.0,pcs,467.51,2026-10-01,88.0,79.0,,B2440-20,False,,False
+102,1,SKU-FAS-1102,Nyloc Nut M6 SS304,Fasteners,WH-A Bhiwandi,6.0,pcs,26.33,2026-07-21,5.0,0.0,,B2479-67,False,,False
+103,1,SKU-PAC-1103,Corrugated Box 5-ply 400x300x300,Packaging,WH-B Vasai,894.0,pcs,51.73,2026-11-09,331.0,284.0,,B2437-98,False,,False
+104,1,SKU-BEA-1104,Deep Groove Ball Bearing 6219-2RS,Bearings,WH-C Chakan (Pune),788.0,pcs,232.33,2026-11-18,141.0,150.0,,B2403-18,False,,False
+105,1,SKU-CHE-1105,Epoxy Primer Zinc Rich 4 L,Chemicals,WH-B Vasai,130.0,tin,1907.15,2026-09-27,50.0,57.0,2027-06-01,B2498-75,False,,False
+106,1,SKU-FAS-1106,Nyloc Nut M10 SS304,Fasteners,WH-B Vasai,603.0,pcs,4.46,2026-09-09,122.0,106.0,,B2411-41,False,,False
+107,1,SKU-LUB-1107,Industrial Gear Oil EP-220 (20 L),Lubricants,WH-B Vasai,212.0,can,3451.44,2026-11-21,47.0,45.0,2027-07-30,B2416-90,False,,False
+108,1,SKU-HYD-1108,Gear Pump GP-34 cc/rev,Hydraulics,WH-A Bhiwandi,31.0,pcs,5439.32,2026-06-17,5.0,0.0,,B2498-76,False,,False
+109,1,SKU-HYD-1109,"Hydraulic Hose Fitting 3/4"" BSP Straight",Hydraulics,WH-C Chakan (Pune),62.0,pcs,1466.41,2026-11-17,26.0,23.0,,B2539-97,False,,False
+110,1,SKU-RAW-1110,SS316 Round Bar Ø20 mm,Raw Material,WH-B Vasai,484.0,kg,267.62,2026-09-28,81.0,74.0,,B2441-50,False,,False
+111,1,SKU-FAS-1111,Hex Bolt M20x100 Gr 8.8 HDG,Fasteners,WH-C Chakan (Pune),440.0,pcs,55.21,2026-11-16,103.0,79.0,,B2506-48,False,,False
+112,1,SKU-ELE-1112,Power Contactor 32 A 3-pole,Electrical,WH-A Bhiwandi,23.0,pcs,1899.87,2026-09-23,5.0,3.0,,B2553-39,False,,False
+113,1,SKU-HYD-1113,"Hydraulic Hose Fitting 1/4"" BSP 90° Elbow",Hydraulics,WH-A Bhiwandi,1720.0,pcs,318.45,2026-10-11,354.0,314.0,,B2526-70,False,,False
+114,1,SKU-CAS-1114,CI Casting – Pump Housing PH-183,Castings,WH-A Bhiwandi,32.0,pcs,6781.13,2026-11-13,5.0,2.0,,B2452-36,False,,False
+115,1,SKU-PAC-1115,Corrugated Box 5-ply 800x600x500,Packaging,WH-B Vasai,1559.0,pcs,55.64,2026-08-29,285.0,212.0,,B2481-60,False,,False
+116,1,SKU-BEA-1116,Taper Roller Bearing 30217,Bearings,WH-A Bhiwandi,55.0,pcs,2395.13,2026-09-19,40.0,27.0,,B2562-16,False,,False
+117,1,SKU-RAW-1117,SS316 Round Bar Ø25 mm,Raw Material,WH-B Vasai,620.0,kg,295.1,2026-11-17,170.0,151.0,,B2577-76,False,,False
+118,1,SKU-CAS-1118,CI Casting – Pump Housing PH-337,Castings,WH-C Chakan (Pune),108.0,pcs,4854.8,2026-11-03,17.0,13.0,,B2483-67,False,,False
+119,1,SKU-BEA-1119,Deep Groove Ball Bearing 6207-2RS,Bearings,WH-C Chakan (Pune),26.0,pcs,848.4,2026-07-07,5.0,0.0,,B2604-30,False,,False
+120,1,SKU-CHE-1120,Epoxy Primer Zinc Rich 4 L,Chemicals,WH-C Chakan (Pune),46.0,tin,1499.08,2026-10-21,22.0,26.0,2027-09-01,B2439-30,False,,False
+121,1,SKU-CAS-1121,CI Casting – Pump Housing PH-191,Castings,WH-C Chakan (Pune),230.0,pcs,3459.48,2026-11-17,75.0,51.0,,B2434-35,False,,False
+122,1,SKU-BEA-1122,Deep Groove Ball Bearing 6224-2RS,Bearings,WH-A Bhiwandi,174.0,pcs,516.33,2026-10-30,43.0,53.0,,B2522-68,False,,False
+123,1,SKU-ELE-1123,Inductive Proximity Sensor M18 PNP NO,Electrical,WH-A Bhiwandi,201.0,pcs,1200.6,2026-10-26,37.0,37.0,,B2413-33,False,,False
+124,1,SKU-CAS-1124,CI Casting – Pump Housing PH-128,Castings,WH-C Chakan (Pune),211.0,pcs,7432.95,2026-11-22,53.0,44.0,,B2428-63,False,,False
+125,1,SKU-CHE-1125,Epoxy Primer Grey 4 L,Chemicals,WH-B Vasai,27.0,tin,1374.61,2026-09-24,9.0,10.0,2027-06-15,B2579-36,False,,False
+126,1,SKU-BEA-1126,Taper Roller Bearing 30228,Bearings,WH-A Bhiwandi,233.0,pcs,2717.92,2026-11-04,78.0,52.0,,B2467-77,False,,False
+127,1,SKU-PAC-1127,Corrugated Box 5-ply 600x400x400,Packaging,WH-A Bhiwandi,6.0,pcs,107.36,2026-06-29,5.0,0.0,,B2604-25,False,,False
+128,1,SKU-RAW-1128,SS316 Round Bar Ø40 mm,Raw Material,WH-B Vasai,1657.0,kg,248.46,2026-11-16,314.0,331.0,,B2603-18,False,,False
+129,1,SKU-BEA-1129,Deep Groove Ball Bearing 6203-2RS,Bearings,WH-B Vasai,93.0,pcs,666.69,2026-08-28,68.0,60.0,,B2561-68,False,,False
+130,1,SKU-BEA-1130,Taper Roller Bearing 32225,Bearings,WH-C Chakan (Pune),4.0,pcs,2615.24,2026-11-20,31.0,23.0,,B2408-53,False,,False
+131,1,SKU-CHE-1131,Epoxy Primer Grey 4 L,Chemicals,WH-C Chakan (Pune),89.0,tin,2039.73,2026-11-01,66.0,47.0,2026-12-30,B2461-57,False,,False
+132,1,SKU-LUB-1132,Industrial Gear Oil EP-140 (20 L),Lubricants,WH-A Bhiwandi,30.0,can,5577.81,2026-11-25,52.0,60.0,2027-07-30,B2488-71,False,,False
+133,1,SKU-FAS-1133,Nyloc Nut M16 SS304,Fasteners,WH-C Chakan (Pune),39.0,pcs,22.29,2026-07-06,5.0,0.0,,B2412-97,False,,False
+134,1,SKU-FAS-1134,Hex Bolt M12x80 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,467.0,pcs,44.2,2026-11-02,134.0,164.0,,B2452-34,False,,False
+135,1,SKU-FAS-1135,Nyloc Nut M10 SS304,Fasteners,WH-A Bhiwandi,633.0,pcs,2.43,2026-11-23,385.0,323.0,,B2482-44,False,,False
+136,1,SKU-CAS-1136,CI Casting – Pump Housing PH-245,Castings,WH-C Chakan (Pune),1.0,pcs,3473.06,2026-11-24,61.0,59.0,,B2573-16,False,,False
+137,1,SKU-FAS-1137,Hex Bolt M16x80 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,1965.0,pcs,40.16,2026-09-28,462.0,358.0,,B2583-95,False,,False
+138,1,SKU-FAS-1138,Hex Bolt M16x100 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,869.0,pcs,60.1,2026-11-01,212.0,244.0,,B2520-70,False,,False
+139,1,SKU-HYD-1139,"Hydraulic Hose Fitting 3/8"" BSP Straight",Hydraulics,WH-C Chakan (Pune),242.0,pcs,700.27,2026-11-15,66.0,46.0,,B2517-72,False,,False
+140,1,SKU-RAW-1140,EN8 Bright Bar Ø32 mm,Raw Material,WH-B Vasai,540.0,kg,85.21,2026-10-22,291.0,212.0,,B2603-48,False,,False
+141,1,SKU-HYD-1141,"Hydraulic Hose Fitting 3/8"" BSP Tee",Hydraulics,WH-C Chakan (Pune),373.0,pcs,1173.63,2026-10-28,63.0,55.0,,B2425-66,False,,False
+142,1,SKU-FAS-1142,Hex Bolt M20x40 Gr 8.8 HDG,Fasteners,WH-C Chakan (Pune),893.0,pcs,54.01,2026-09-02,197.0,172.0,,B2436-84,False,,False
+143,1,SKU-BEA-1143,Deep Groove Ball Bearing 6202-2RS,Bearings,WH-B Vasai,112.0,pcs,617.47,2026-11-14,28.0,30.0,,B2574-48,False,,False
+144,1,SKU-BEA-1144,Taper Roller Bearing 32220,Bearings,WH-A Bhiwandi,18.0,pcs,4120.11,2026-09-30,13.0,9.0,,B2501-90,False,,False
+145,1,SKU-LUB-1145,Hydraulic Oil HLP-68 (20 L),Lubricants,WH-B Vasai,81.0,can,3799.26,2026-11-13,41.0,44.0,2027-05-31,B2493-63,False,,False
+146,1,SKU-CAS-1146,CI Casting – Pump Housing PH-247,Castings,WH-C Chakan (Pune),37.0,pcs,1723.75,2026-11-26,5.0,3.0,,B2435-20,False,,False
+147,1,SKU-CAS-1147,CI Casting – Pump Housing PH-428,Castings,WH-B Vasai,156.0,pcs,6959.18,2026-08-29,58.0,40.0,,B2610-67,False,,False
+148,1,SKU-CHE-1148,Epoxy Primer Red Oxide 4 L,Chemicals,WH-A Bhiwandi,111.0,tin,960.77,2026-11-07,46.0,33.0,2027-04-02,B2540-83,False,,False
+149,1,SKU-FAS-1149,Hex Bolt M10x150 Gr 8.8 HDG,Fasteners,WH-C Chakan (Pune),264.0,pcs,64.0,2026-10-30,167.0,148.0,,B2463-70,False,,False
+150,1,SKU-FAS-1150,Hex Bolt M24x150 Gr 8.8 HDG,Fasteners,WH-C Chakan (Pune),255.0,pcs,41.4,2026-09-17,211.0,180.0,,B2521-83,False,,False
+151,1,SKU-BEA-1151,Taper Roller Bearing 32229,Bearings,WH-B Vasai,110.0,pcs,2618.03,2026-11-11,32.0,38.0,,B2474-72,False,,False
+152,1,SKU-FAS-1152,Hex Bolt M10x100 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,877.0,pcs,19.38,2026-09-18,319.0,320.0,,B2445-85,False,,False
+153,1,SKU-CAS-1153,CI Casting – Pump Housing PH-437,Castings,WH-B Vasai,95.0,pcs,3107.14,2026-11-21,44.0,46.0,,B2488-20,False,,False
+154,1,SKU-CAS-1154,CI Casting – Pump Housing PH-404,Castings,WH-A Bhiwandi,285.0,pcs,8453.17,2026-09-02,54.0,51.0,,B2548-54,False,,False
+155,1,SKU-BEA-1155,Taper Roller Bearing 32200,Bearings,WH-A Bhiwandi,352.0,pcs,1580.13,2026-11-11,72.0,49.0,,B2500-70,False,,False
+156,1,SKU-HYD-1156,Gear Pump GP-19 cc/rev,Hydraulics,WH-C Chakan (Pune),226.0,pcs,6178.87,2026-09-26,59.0,53.0,,B2411-22,False,,False
+157,1,SKU-HYD-1157,Gear Pump GP-31 cc/rev,Hydraulics,WH-B Vasai,244.0,pcs,5787.52,2026-11-23,42.0,39.0,,B2573-85,False,,False
+158,1,SKU-RAW-1158,EN8 Bright Bar Ø32 mm,Raw Material,WH-C Chakan (Pune),81.0,kg,93.62,2026-11-26,12.0,11.0,,B2457-46,False,,False
+159,1,SKU-HYD-1159,Gear Pump GP-22 cc/rev,Hydraulics,WH-A Bhiwandi,269.0,pcs,3465.52,2026-11-24,50.0,40.0,,B2432-25,False,,False
+160,1,SKU-FAS-1160,Hex Bolt M20x50 Gr 8.8 HDG,Fasteners,WH-B Vasai,344.0,pcs,43.52,2026-09-28,141.0,99.0,,B2420-91,False,,False
+161,1,SKU-ELE-1161,Power Contactor 32 A 3-pole,Electrical,WH-B Vasai,1.0,pcs,4325.55,2026-10-05,22.0,22.0,,B2486-17,False,,False
+162,1,SKU-HYD-1162,Gear Pump GP-26 cc/rev,Hydraulics,WH-A Bhiwandi,41.0,pcs,14259.24,2026-11-11,17.0,14.0,,B2539-65,False,,False
+163,1,SKU-FAS-1163,Nyloc Nut M12 SS304,Fasteners,WH-C Chakan (Pune),2019.0,pcs,4.04,2026-11-25,389.0,297.0,,B2439-93,False,,False
+164,1,SKU-BEA-1164,Deep Groove Ball Bearing 6206-2RS,Bearings,WH-B Vasai,159.0,pcs,867.49,2026-11-16,30.0,38.0,,B2587-18,False,,False
+165,1,SKU-PAC-1165,Corrugated Box 5-ply 400x300x300,Packaging,WH-C Chakan (Pune),838.0,pcs,65.35,2026-11-15,173.0,160.0,,B2494-78,False,,False
+166,1,SKU-LUB-1166,Hydraulic Oil HLP-32 (20 L),Lubricants,WH-B Vasai,66.0,can,4025.14,2026-09-17,15.0,13.0,2027-04-18,B2428-90,False,,False
+167,1,SKU-ELE-1167,Power Contactor 25 A 3-pole,Electrical,WH-A Bhiwandi,17.0,pcs,4135.01,2026-11-26,38.0,39.0,,B2528-78,False,,False
+168,1,SKU-ELE-1168,Power Contactor 18 A 3-pole,Electrical,WH-A Bhiwandi,19.0,pcs,4393.56,2026-11-16,5.0,4.0,,B2518-96,False,,False
+169,1,SKU-CAS-1169,CI Casting – Pump Housing PH-396,Castings,WH-A Bhiwandi,7.0,pcs,6568.86,2026-08-18,5.0,0.0,,B2412-41,False,,False
+170,1,SKU-CAS-1170,CI Casting – Pump Housing PH-107,Castings,WH-A Bhiwandi,206.0,pcs,3443.56,2026-09-28,45.0,52.0,,B2610-23,False,,False
+171,1,SKU-HYD-1171,"Hydraulic Hose Fitting 1/4"" BSP Straight",Hydraulics,WH-B Vasai,84.0,pcs,1573.65,2026-10-31,49.0,45.0,,B2436-51,False,,False
+172,1,SKU-RAW-1172,EN8 Bright Bar Ø32 mm,Raw Material,WH-A Bhiwandi,695.0,kg,91.7,2026-11-22,117.0,91.0,,B2549-15,False,,False
+173,1,SKU-CAS-1173,CI Casting – Pump Housing PH-151,Castings,WH-C Chakan (Pune),5.0,pcs,2351.6,2026-10-02,66.0,58.0,,B2552-46,False,,False
+174,1,SKU-CAS-1174,CI Casting – Pump Housing PH-205,Castings,WH-A Bhiwandi,37.0,pcs,4488.06,2026-10-10,25.0,17.0,,B2557-21,False,,False
+175,1,SKU-BEA-1175,Deep Groove Ball Bearing 6223-2RS,Bearings,WH-A Bhiwandi,242.0,pcs,929.92,2026-11-10,43.0,41.0,,B2519-90,False,,False
+176,1,SKU-RAW-1176,SS316 Round Bar Ø25 mm,Raw Material,WH-A Bhiwandi,640.0,kg,226.41,2026-11-01,284.0,247.0,,B2566-56,False,,False
+177,1,SKU-HYD-1177,Gear Pump GP-31 cc/rev,Hydraulics,WH-C Chakan (Pune),35.0,pcs,8101.83,2026-09-02,11.0,8.0,,B2532-24,True,Gupta & Sons,False
+178,1,SKU-HYD-1178,"Hydraulic Hose Fitting 3/4"" BSP Tee",Hydraulics,WH-C Chakan (Pune),124.0,pcs,1225.69,2026-11-20,61.0,59.0,,B2589-62,False,,False
+179,1,SKU-RAW-1179,SS316 Round Bar Ø32 mm,Raw Material,WH-A Bhiwandi,1177.0,kg,263.28,2026-11-08,206.0,228.0,,B2496-27,False,,False
+180,1,SKU-ELE-1180,Power Contactor 25 A 3-pole,Electrical,WH-C Chakan (Pune),1.0,pcs,2168.4,2026-11-18,8.0,10.0,,B2520-68,False,,False
+181,1,SKU-HYD-1181,"Hydraulic Hose Fitting 1/2"" BSP Tee",Hydraulics,WH-A Bhiwandi,177.0,pcs,1530.09,2026-09-06,54.0,59.0,,B2526-37,False,,False
+182,1,SKU-HYD-1182,"Hydraulic Hose Fitting 3/8"" BSP 90° Elbow",Hydraulics,WH-B Vasai,18.0,pcs,1492.67,2026-09-28,16.0,11.0,,B2521-74,False,,False
+183,1,SKU-BEA-1183,Taper Roller Bearing 33226,Bearings,WH-B Vasai,59.0,pcs,3529.84,2026-09-04,34.0,30.0,,B2588-62,True,Bhatia Engineering Works,False
+184,1,SKU-CAS-1184,CI Casting – Pump Housing PH-283,Castings,WH-B Vasai,230.0,pcs,1316.29,2026-11-24,45.0,44.0,,B2550-13,False,,False
+185,1,SKU-ELE-1185,Power Contactor 18 A 3-pole,Electrical,WH-C Chakan (Pune),141.0,pcs,4024.85,2026-10-29,29.0,35.0,,B2557-79,False,,False
+186,1,SKU-BEA-1186,Taper Roller Bearing 32212,Bearings,WH-C Chakan (Pune),138.0,pcs,2552.84,2026-10-24,48.0,51.0,,B2523-84,False,,False
+187,1,SKU-FAS-1187,Hex Bolt M12x60 Gr 8.8 HDG,Fasteners,WH-B Vasai,1739.0,pcs,54.6,2026-11-10,318.0,245.0,,B2516-89,False,,False
+188,1,SKU-FAS-1188,Hex Bolt M8x50 Gr 8.8 HDG,Fasteners,WH-B Vasai,163.0,pcs,34.28,2026-11-22,127.0,109.0,,B2539-26,False,,False
+189,1,SKU-ELE-1189,Power Contactor 18 A 3-pole,Electrical,WH-B Vasai,91.0,pcs,4712.82,2026-11-26,22.0,16.0,,B2488-93,False,,False
+190,1,SKU-ELE-1190,Power Contactor 40 A 3-pole,Electrical,WH-B Vasai,47.0,pcs,4399.52,2026-09-28,16.0,12.0,,B2598-16,False,,False
+191,1,SKU-CAS-1191,CI Casting – Pump Housing PH-280,Castings,WH-B Vasai,54.0,pcs,5716.0,2026-11-21,16.0,12.0,,B2582-98,False,,False
+192,1,SKU-CAS-1192,CI Casting – Pump Housing PH-182,Castings,WH-A Bhiwandi,79.0,pcs,5394.03,2026-11-16,29.0,30.0,,B2571-50,False,,False
+193,1,SKU-ELE-1193,Power Contactor 65 A 3-pole,Electrical,WH-A Bhiwandi,239.0,pcs,4897.65,2026-11-23,39.0,27.0,,B2482-29,False,,False
+194,1,SKU-BEA-1194,Deep Groove Ball Bearing 6228-2RS,Bearings,WH-C Chakan (Pune),550.0,pcs,340.66,2026-11-04,226.0,153.0,,B2514-53,False,,False
+195,1,SKU-CAS-1195,CI Casting – Pump Housing PH-447,Castings,WH-C Chakan (Pune),240.0,pcs,4131.9,2026-11-26,52.0,55.0,,B2565-34,False,,False
+196,1,SKU-HYD-1196,"Hydraulic Hose Fitting 1/2"" BSP Straight",Hydraulics,WH-A Bhiwandi,334.0,pcs,779.28,2026-10-30,65.0,44.0,,B2555-87,False,,False
+197,1,SKU-RAW-1197,EN8 Bright Bar Ø80 mm,Raw Material,WH-C Chakan (Pune),11.0,kg,90.94,2026-05-11,5.0,0.0,,B2535-52,False,,False
+198,1,SKU-FAS-1198,Hex Bolt M20x80 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,694.0,pcs,59.78,2026-11-06,200.0,217.0,,B2436-35,False,,False
+199,1,SKU-RAW-1199,EN8 Bright Bar Ø80 mm,Raw Material,WH-B Vasai,865.0,kg,73.1,2026-11-11,220.0,159.0,,B2458-13,False,,False
+200,1,SKU-BEA-1200,Deep Groove Ball Bearing 6204-2RS,Bearings,WH-B Vasai,24.0,pcs,192.41,2026-04-29,5.0,0.0,,B2577-92,False,,False
+201,1,SKU-ELE-1201,Inductive Proximity Sensor M18 PNP NO,Electrical,WH-C Chakan (Pune),8.0,pcs,2491.13,2026-10-04,29.0,25.0,,B2415-28,False,,False
+202,1,SKU-CAS-1202,CI Casting – Pump Housing PH-282,Castings,WH-A Bhiwandi,121.0,pcs,4262.45,2026-11-15,88.0,60.0,,B2420-75,False,,False
+203,1,SKU-RAW-1203,SS316 Round Bar Ø20 mm,Raw Material,WH-A Bhiwandi,868.0,kg,269.81,2026-10-21,229.0,166.0,,B2493-22,False,,False
+204,1,SKU-CAS-1204,CI Casting – Pump Housing PH-365,Castings,WH-B Vasai,147.0,pcs,4207.56,2026-11-11,86.0,60.0,,B2449-81,False,,False
+205,1,SKU-FAS-1205,Nyloc Nut M12 SS304,Fasteners,WH-B Vasai,36.0,pcs,24.93,2026-07-29,5.0,0.0,,B2436-66,False,,False
+206,1,SKU-FAS-1206,Nyloc Nut M8 SS304,Fasteners,WH-A Bhiwandi,292.0,pcs,21.27,2026-09-22,144.0,162.0,,B2596-24,False,,False
+207,1,SKU-FAS-1207,Hex Bolt M8x80 Gr 8.8 HDG,Fasteners,WH-B Vasai,558.0,pcs,6.0,2026-11-23,397.0,342.0,,B2412-18,False,,False
+208,1,SKU-RAW-1208,SS316 Round Bar Ø20 mm,Raw Material,WH-C Chakan (Pune),2996.0,kg,226.01,2026-11-24,565.0,387.0,,B2529-88,False,,False
+209,1,SKU-PAC-1209,Corrugated Box 5-ply 600x400x400,Packaging,WH-C Chakan (Pune),242.0,pcs,103.43,2026-10-12,55.0,59.0,,B2532-39,False,,False
+210,1,SKU-CAS-1210,CI Casting – Pump Housing PH-353,Castings,WH-B Vasai,15.0,pcs,6471.6,2026-10-09,7.0,7.0,,B2589-49,False,,False
+211,1,SKU-RAW-1211,SS316 Round Bar Ø16 mm,Raw Material,WH-B Vasai,37.0,kg,229.72,2026-05-25,5.0,0.0,,B2534-94,False,,False
+212,1,SKU-HYD-1212,Gear Pump GP-58 cc/rev,Hydraulics,WH-C Chakan (Pune),31.0,pcs,8367.17,2026-05-28,5.0,0.0,,B2438-68,False,,False
+213,1,SKU-CAS-1213,CI Casting – Pump Housing PH-115,Castings,WH-A Bhiwandi,86.0,pcs,1698.07,2026-09-30,37.0,45.0,,B2440-48,False,,False
+214,1,SKU-LUB-1214,Industrial Gear Oil EP-320 (20 L),Lubricants,WH-B Vasai,83.0,can,4362.12,2026-11-09,67.0,57.0,2026-12-02,B2431-59,False,,False
+215,1,SKU-BEA-1215,Taper Roller Bearing 31224,Bearings,WH-C Chakan (Pune),251.0,pcs,954.33,2026-11-13,50.0,47.0,,B2569-80,False,,False
+216,1,SKU-BEA-1216,Taper Roller Bearing 30220,Bearings,WH-A Bhiwandi,196.0,pcs,3485.83,2026-09-15,32.0,39.0,,B2489-55,False,,False
+217,1,SKU-FAS-1217,Hex Bolt M12x40 Gr 8.8 HDG,Fasteners,WH-B Vasai,1199.0,pcs,23.89,2026-11-09,303.0,240.0,,B2469-12,False,,False
+218,1,SKU-HYD-1218,Gear Pump GP-13 cc/rev,Hydraulics,WH-B Vasai,11.0,pcs,12213.86,2026-05-17,5.0,0.0,,B2552-53,False,,False
+219,1,SKU-HYD-1219,Gear Pump GP-14 cc/rev,Hydraulics,WH-C Chakan (Pune),203.0,pcs,7797.14,2026-09-11,33.0,24.0,,B2477-65,False,,False
+220,1,SKU-BEA-1220,Deep Groove Ball Bearing 6228-2RS,Bearings,WH-A Bhiwandi,318.0,pcs,656.6,2026-10-20,71.0,54.0,,B2608-88,False,,False
+221,1,SKU-BEA-1221,Taper Roller Bearing 31217,Bearings,WH-A Bhiwandi,137.0,pcs,3019.9,2026-11-03,29.0,21.0,,B2417-91,False,,False
+222,1,SKU-RAW-1222,SS316 Round Bar Ø32 mm,Raw Material,WH-B Vasai,2141.0,kg,227.66,2026-09-06,435.0,356.0,,B2408-41,False,,False
+223,1,SKU-BEA-1223,Taper Roller Bearing 31204,Bearings,WH-A Bhiwandi,79.0,pcs,3463.27,2026-11-01,52.0,44.0,,B2406-17,False,,False
+224,1,SKU-FAS-1224,Hex Bolt M12x100 Gr 8.8 HDG,Fasteners,WH-B Vasai,452.0,pcs,62.26,2026-08-29,243.0,191.0,,B2436-40,False,,False
+225,1,SKU-HYD-1225,Gear Pump GP-41 cc/rev,Hydraulics,WH-A Bhiwandi,100.0,pcs,11846.33,2026-11-23,23.0,22.0,,B2591-40,False,,False
+226,1,SKU-HYD-1226,Gear Pump GP-38 cc/rev,Hydraulics,WH-B Vasai,70.0,pcs,3454.33,2026-11-08,38.0,36.0,,B2575-41,False,,False
+227,1,SKU-HYD-1227,Gear Pump GP-60 cc/rev,Hydraulics,WH-A Bhiwandi,11.0,pcs,7102.55,2026-11-04,17.0,21.0,,B2414-98,False,,False
+228,1,SKU-HYD-1228,"Hydraulic Hose Fitting 1/2"" BSP Tee",Hydraulics,WH-B Vasai,152.0,pcs,1156.91,2026-10-27,81.0,59.0,,B2514-59,False,,False
+229,1,SKU-BEA-1229,Deep Groove Ball Bearing 6214-2RS,Bearings,WH-B Vasai,43.0,pcs,739.52,2026-10-31,20.0,21.0,,B2608-92,False,,False
+230,1,SKU-FAS-1230,Hex Bolt M16x80 Gr 8.8 HDG,Fasteners,WH-C Chakan (Pune),549.0,pcs,24.3,2026-10-31,312.0,221.0,,B2530-18,False,,False
+231,1,SKU-BEA-1231,Deep Groove Ball Bearing 6202-2RS,Bearings,WH-C Chakan (Pune),529.0,pcs,202.72,2026-11-06,197.0,210.0,,B2441-41,False,,False
+232,1,SKU-CAS-1232,CI Casting – Pump Housing PH-404,Castings,WH-C Chakan (Pune),84.0,pcs,3531.61,2026-10-27,45.0,32.0,,B2484-46,False,,False
+233,1,SKU-BEA-1233,Deep Groove Ball Bearing 6208-2RS,Bearings,WH-C Chakan (Pune),19.0,pcs,869.42,2026-10-19,29.0,31.0,,B2467-29,False,,False
+234,1,SKU-FAS-1234,Hex Bolt M12x50 Gr 8.8 HDG,Fasteners,WH-C Chakan (Pune),2494.0,pcs,36.08,2026-11-04,578.0,400.0,,B2458-36,False,,False
+235,1,SKU-ELE-1235,Power Contactor 25 A 3-pole,Electrical,WH-B Vasai,26.0,pcs,3141.02,2026-10-06,5.0,2.0,,B2455-59,False,,False
+236,1,SKU-HYD-1236,Gear Pump GP-14 cc/rev,Hydraulics,WH-A Bhiwandi,66.0,pcs,6694.49,2026-10-25,19.0,17.0,,B2606-86,False,,False
+237,1,SKU-BEA-1237,Taper Roller Bearing 30218,Bearings,WH-C Chakan (Pune),2.0,pcs,2967.23,2026-11-14,15.0,10.0,,B2529-73,False,,False
+238,1,SKU-FAS-1238,Hex Bolt M12x150 Gr 8.8 HDG,Fasteners,WH-C Chakan (Pune),172.0,pcs,11.13,2026-11-18,40.0,27.0,,B2592-56,False,,False
+239,1,SKU-HYD-1239,Gear Pump GP-43 cc/rev,Hydraulics,WH-B Vasai,87.0,pcs,6491.85,2026-11-21,44.0,33.0,,B2563-66,False,,False
+240,1,SKU-BEA-1240,Taper Roller Bearing 31200,Bearings,WH-A Bhiwandi,118.0,pcs,1425.84,2026-11-11,53.0,47.0,,B2411-66,False,,False
+241,1,SKU-CAS-1241,CI Casting – Pump Housing PH-163,Castings,WH-B Vasai,186.0,pcs,3274.05,2026-10-30,50.0,55.0,,B2570-84,False,,False
+242,1,SKU-RAW-1242,EN8 Bright Bar Ø40 mm,Raw Material,WH-A Bhiwandi,854.0,kg,89.6,2026-11-11,142.0,173.0,,B2496-85,False,,False
+243,1,SKU-BEA-1243,Deep Groove Ball Bearing 6210-2RS,Bearings,WH-C Chakan (Pune),2956.0,pcs,366.05,2026-10-12,568.0,379.0,,B2606-92,False,,False
+244,1,SKU-FAS-1244,Hex Bolt M20x100 Gr 8.8 HDG,Fasteners,WH-B Vasai,106.0,pcs,14.86,2026-11-18,561.0,399.0,,B2600-61,False,,False
+245,1,SKU-FAS-1245,Nyloc Nut M10 SS304,Fasteners,WH-C Chakan (Pune),1136.0,pcs,26.79,2026-11-12,245.0,248.0,,B2495-88,False,,False
+246,1,SKU-RAW-1246,EN8 Bright Bar Ø40 mm,Raw Material,WH-C Chakan (Pune),1665.0,kg,85.35,2026-11-25,308.0,242.0,,B2527-77,False,,False
+247,1,SKU-FAS-1247,Hex Bolt M12x80 Gr 8.8 HDG,Fasteners,WH-B Vasai,441.0,pcs,33.13,2026-11-01,121.0,81.0,,B2476-82,False,,False
+248,1,SKU-BEA-1248,Taper Roller Bearing 30208,Bearings,WH-A Bhiwandi,192.0,pcs,804.32,2026-11-13,57.0,44.0,,B2597-74,False,,False
+249,1,SKU-BEA-1249,Taper Roller Bearing 30214,Bearings,WH-B Vasai,108.0,pcs,3290.08,2026-10-12,37.0,30.0,,B2608-33,False,,False
+250,1,SKU-HYD-1250,Gear Pump GP-53 cc/rev,Hydraulics,WH-A Bhiwandi,49.0,pcs,2868.41,2026-11-26,7.0,9.0,,B2569-87,False,,False
+251,1,SKU-FAS-1251,Hex Bolt M10x50 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,371.0,pcs,4.97,2026-10-31,142.0,101.0,,B2462-65,False,,False
+252,1,SKU-BEA-1252,Deep Groove Ball Bearing 6219-2RS,Bearings,WH-A Bhiwandi,27.0,pcs,802.47,2026-11-08,23.0,27.0,,B2511-63,False,,False
+253,1,SKU-BEA-1253,Taper Roller Bearing 30219,Bearings,WH-B Vasai,74.0,pcs,3798.29,2026-10-18,40.0,28.0,,B2489-67,False,,False
+254,1,SKU-HYD-1254,"Hydraulic Hose Fitting 1"" BSP Tee",Hydraulics,WH-B Vasai,30.0,pcs,314.11,2026-04-30,5.0,0.0,,B2573-93,False,,False
+255,1,SKU-FAS-1255,Hex Bolt M24x80 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,336.0,pcs,40.95,2026-11-21,76.0,56.0,,B2413-12,False,,False
+256,1,SKU-BEA-1256,Taper Roller Bearing 30216,Bearings,WH-A Bhiwandi,123.0,pcs,2557.43,2026-10-23,32.0,33.0,,B2598-81,False,,False
+257,1,SKU-RAW-1257,EN8 Bright Bar Ø63 mm,Raw Material,WH-B Vasai,1221.0,kg,85.15,2026-10-02,536.0,380.0,,B2436-25,False,,False
+258,1,SKU-BEA-1258,Deep Groove Ball Bearing 6207-2RS,Bearings,WH-B Vasai,1129.0,pcs,158.73,2026-11-21,254.0,195.0,,B2439-77,False,,False
+259,1,SKU-ELE-1259,Power Contactor 65 A 3-pole,Electrical,WH-C Chakan (Pune),252.0,pcs,3081.8,2026-11-26,41.0,51.0,,B2487-50,False,,False
+260,1,SKU-BEA-1260,Taper Roller Bearing 33202,Bearings,WH-C Chakan (Pune),340.0,pcs,4125.18,2026-11-06,67.0,53.0,,B2575-99,False,,False
+261,1,SKU-BEA-1261,Deep Groove Ball Bearing 6218-2RS,Bearings,WH-C Chakan (Pune),40.0,pcs,470.95,2026-05-16,5.0,0.0,,B2514-99,False,,False
+262,1,SKU-CAS-1262,CI Casting – Pump Housing PH-366,Castings,WH-C Chakan (Pune),17.0,pcs,4935.2,2026-11-24,24.0,21.0,,B2462-48,False,,False
+263,1,SKU-ELE-1263,Inductive Proximity Sensor M30 PNP NO,Electrical,WH-A Bhiwandi,7.0,pcs,1489.2,2026-09-30,49.0,42.0,,B2547-10,False,,False
+264,1,SKU-HYD-1264,"Hydraulic Hose Fitting 1/2"" BSP 90° Elbow",Hydraulics,WH-B Vasai,141.0,pcs,1177.98,2026-09-30,40.0,45.0,,B2484-76,False,,False
+265,1,SKU-FAS-1265,Hex Bolt M8x80 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,1656.0,pcs,8.76,2026-11-12,410.0,351.0,,B2468-84,False,,False
+266,1,SKU-CAS-1266,CI Casting – Pump Housing PH-348,Castings,WH-C Chakan (Pune),182.0,pcs,6343.03,2026-10-27,67.0,57.0,,B2441-81,True,Nair Tools Pvt Ltd,False
+267,1,SKU-CAS-1267,CI Casting – Pump Housing PH-160,Castings,WH-B Vasai,66.0,pcs,3413.8,2026-11-15,27.0,33.0,,B2413-49,False,,False
+268,1,SKU-PAC-1268,Corrugated Box 5-ply 400x300x300,Packaging,WH-A Bhiwandi,907.0,pcs,125.49,2026-11-24,248.0,218.0,,B2601-58,False,,False
+269,1,SKU-CAS-1269,CI Casting – Pump Housing PH-170,Castings,WH-C Chakan (Pune),113.0,pcs,4484.48,2026-10-02,27.0,30.0,,B2560-62,False,,False
+270,1,SKU-FAS-1270,Hex Bolt M10x150 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,340.0,pcs,51.07,2026-10-01,194.0,163.0,,B2559-79,False,,False
+271,1,SKU-BEA-1271,Taper Roller Bearing 31218,Bearings,WH-A Bhiwandi,19.0,pcs,2444.47,2026-10-28,5.0,3.0,,B2549-66,False,,False
+272,1,SKU-BEA-1272,Deep Groove Ball Bearing 6225-2RS,Bearings,WH-B Vasai,73.0,pcs,932.51,2026-11-23,33.0,36.0,,B2440-49,False,,False
+273,1,SKU-BEA-1273,Taper Roller Bearing 32200,Bearings,WH-C Chakan (Pune),55.0,pcs,820.29,2026-11-14,12.0,11.0,,B2431-16,False,,False
+274,1,SKU-BEA-1274,Taper Roller Bearing 32218,Bearings,WH-B Vasai,28.0,pcs,1978.1,2026-11-26,23.0,16.0,,B2573-22,False,,False
+275,1,SKU-FAS-1275,Hex Bolt M24x100 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,686.0,pcs,26.77,2026-09-22,123.0,91.0,,B2543-67,False,,False
+276,1,SKU-HYD-1276,Gear Pump GP-53 cc/rev,Hydraulics,WH-B Vasai,8.0,pcs,9646.36,2026-07-04,5.0,0.0,,B2418-48,False,,False
+277,1,SKU-FAS-1277,Hex Bolt M16x150 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,661.0,pcs,37.95,2026-09-03,209.0,148.0,,B2482-97,False,,False
+278,1,SKU-ELE-1278,Power Contactor 65 A 3-pole,Electrical,WH-B Vasai,6.0,pcs,1908.16,2026-11-04,5.0,2.0,,B2506-81,False,,False
+279,1,SKU-BEA-1279,Deep Groove Ball Bearing 6227-2RS,Bearings,WH-C Chakan (Pune),723.0,pcs,410.57,2026-10-31,328.0,312.0,,B2403-25,False,,False
+280,1,SKU-BEA-1280,Deep Groove Ball Bearing 6215-2RS,Bearings,WH-A Bhiwandi,195.0,pcs,625.83,2026-11-07,69.0,53.0,,B2410-45,False,,False
+281,1,SKU-CAS-1281,CI Casting – Pump Housing PH-133,Castings,WH-A Bhiwandi,215.0,pcs,7445.0,2026-11-08,68.0,58.0,,B2578-96,False,,False
+282,1,SKU-HYD-1282,Gear Pump GP-53 cc/rev,Hydraulics,WH-C Chakan (Pune),9.0,pcs,13773.32,2026-08-27,5.0,0.0,,B2505-45,False,,False
+283,1,SKU-BEA-1283,Taper Roller Bearing 31204,Bearings,WH-B Vasai,144.0,pcs,469.35,2026-11-16,108.0,104.0,,B2577-64,False,,False
+284,1,SKU-HYD-1284,"Hydraulic Hose Fitting 1/4"" BSP Tee",Hydraulics,WH-C Chakan (Pune),54.0,pcs,1045.52,2026-11-23,35.0,39.0,,B2578-18,False,,False
+285,1,SKU-CAS-1285,CI Casting – Pump Housing PH-131,Castings,WH-B Vasai,9.0,pcs,5771.15,2026-11-07,5.0,6.0,,B2498-61,False,,False
+286,1,SKU-HYD-1286,"Hydraulic Hose Fitting 1"" BSP Tee",Hydraulics,WH-C Chakan (Pune),204.0,pcs,807.03,2026-11-14,41.0,29.0,,B2573-13,False,,False
+287,1,SKU-BEA-1287,Deep Groove Ball Bearing 6221-2RS,Bearings,WH-C Chakan (Pune),46.0,pcs,867.28,2026-09-20,12.0,10.0,,B2559-66,False,,False
+288,1,SKU-RAW-1288,EN8 Bright Bar Ø25 mm,Raw Material,WH-A Bhiwandi,1704.0,kg,75.32,2026-09-25,336.0,304.0,,B2539-28,False,,False
+289,1,SKU-CAS-1289,CI Casting – Pump Housing PH-340,Castings,WH-B Vasai,4.0,pcs,3892.46,2026-10-17,5.0,2.0,,B2544-16,False,,False
+290,1,SKU-LUB-1290,Hydraulic Oil HLP-68 (20 L),Lubricants,WH-C Chakan (Pune),35.0,can,3521.13,2026-06-12,5.0,0.0,2026-12-07,B2401-91,False,,False
+291,1,SKU-HYD-1291,"Hydraulic Hose Fitting 3/8"" BSP 90° Elbow",Hydraulics,WH-C Chakan (Pune),254.0,pcs,1207.19,2026-11-11,56.0,54.0,,B2402-56,False,,False
+292,1,SKU-BEA-1292,Deep Groove Ball Bearing 6205-2RS,Bearings,WH-A Bhiwandi,3.0,pcs,336.35,2026-10-22,129.0,104.0,,B2473-32,False,,False
+293,1,SKU-CAS-1293,CI Casting – Pump Housing PH-294,Castings,WH-C Chakan (Pune),47.0,pcs,3670.2,2026-09-23,15.0,15.0,,B2444-77,False,,False
+294,1,SKU-CAS-1294,CI Casting – Pump Housing PH-267,Castings,WH-A Bhiwandi,90.0,pcs,3244.54,2026-11-01,14.0,10.0,,B2421-70,False,,False
+295,1,SKU-FAS-1295,Hex Bolt M10x100 Gr 8.8 HDG,Fasteners,WH-B Vasai,1198.0,pcs,49.82,2026-09-06,225.0,196.0,,B2535-98,False,,False
+296,1,SKU-BEA-1296,Taper Roller Bearing 31203,Bearings,WH-B Vasai,192.0,pcs,1269.73,2026-09-14,41.0,29.0,,B2466-80,False,,False
+297,1,SKU-FAS-1297,Hex Bolt M10x40 Gr 8.8 HDG,Fasteners,WH-B Vasai,118.0,pcs,18.04,2026-11-15,29.0,26.0,,B2505-57,False,,False
+298,1,SKU-FAS-1298,Hex Bolt M12x50 Gr 8.8 HDG,Fasteners,WH-A Bhiwandi,460.0,pcs,6.34,2026-11-15,111.0,107.0,,B2597-97,False,,False
+299,1,SKU-HYD-1299,Gear Pump GP-22 cc/rev,Hydraulics,WH-C Chakan (Pune),350.0,pcs,14481.34,2026-10-22,65.0,50.0,,B2477-46,True,Gupta Enterprises,False
+300,1,SKU-BEA-1300,Deep Groove Ball Bearing 6218-2RS,Bearings,WH-A Bhiwandi,882.0,pcs,281.29,2026-09-19,367.0,388.0,,B2594-69,False,,False
+301,2,CAT-SKU-0,Black pepper grade 0,Spices,Kochi Godown,100.0,kg,520.0,2026-09-23,20.0,0.0,,,False,,False
+302,2,CAT-SKU-1,Black pepper grade 1,Spices,Kochi Godown,100.0,kg,520.0,2026-08-30,20.0,0.0,,,False,,False
+303,2,CAT-SKU-2,Black pepper grade 2,Spices,Kochi Godown,100.0,kg,520.0,2026-08-25,20.0,0.0,,,False,,False
+304,2,CAT-SKU-3,Black pepper grade 3,Spices,Kochi Godown,100.0,kg,520.0,2026-07-28,20.0,0.0,,,False,,False
+305,2,CAT-SKU-4,Black pepper grade 4,Spices,Kochi Godown,100.0,kg,520.0,2026-10-26,20.0,0.0,,,False,,False
+306,2,CAT-SKU-5,Black pepper grade 5,Spices,Kochi Godown,100.0,kg,520.0,2026-10-28,20.0,0.0,,,False,,False
+307,2,CAT-SKU-6,Black pepper grade 6,Spices,Kochi Godown,100.0,kg,520.0,2026-07-25,20.0,0.0,,,False,,False
+308,2,CAT-SKU-7,Black pepper grade 7,Spices,Kochi Godown,100.0,kg,520.0,2026-07-30,20.0,0.0,,,False,,False
+309,2,CAT-SKU-8,Black pepper grade 8,Spices,Kochi Godown,100.0,kg,520.0,2026-07-27,20.0,0.0,,,False,,False
+310,2,CAT-SKU-9,Black pepper grade 9,Spices,Kochi Godown,100.0,kg,520.0,2026-07-26,20.0,0.0,,,False,,False
+311,2,CAT-SKU-10,Black pepper grade 10,Spices,Kochi Godown,100.0,kg,520.0,2026-09-08,20.0,0.0,,,False,,False
+312,2,CAT-SKU-11,Black pepper grade 11,Spices,Kochi Godown,100.0,kg,520.0,2026-11-05,20.0,0.0,,,False,,False
+313,2,CAT-SKU-12,Black pepper grade 12,Spices,Kochi Godown,100.0,kg,520.0,2026-10-21,20.0,0.0,,,False,,False
+314,2,CAT-SKU-13,Black pepper grade 13,Spices,Kochi Godown,100.0,kg,520.0,2026-10-31,20.0,0.0,,,False,,False
+315,2,CAT-SKU-14,Black pepper grade 14,Spices,Kochi Godown,100.0,kg,520.0,2026-08-31,20.0,0.0,,,False,,False
+316,2,CAT-SKU-15,Black pepper grade 15,Spices,Kochi Godown,100.0,kg,520.0,2026-09-20,20.0,0.0,,,False,,False
+317,2,CAT-SKU-16,Black pepper grade 16,Spices,Kochi Godown,100.0,kg,520.0,2026-07-27,20.0,0.0,,,False,,False
+318,2,CAT-SKU-17,Black pepper grade 17,Spices,Kochi Godown,100.0,kg,520.0,2026-10-16,20.0,0.0,,,False,,False
+319,2,CAT-SKU-18,Black pepper grade 18,Spices,Kochi Godown,100.0,kg,520.0,2026-07-17,20.0,0.0,,,False,,False
+320,2,CAT-SKU-19,Black pepper grade 19,Spices,Kochi Godown,100.0,kg,520.0,2026-11-21,20.0,0.0,,,False,,False
